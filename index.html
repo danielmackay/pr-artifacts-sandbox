@@ -1,0 +1,5 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Slugify</title>
+<style>body{font-family:system-ui;margin:40px}input{font-size:18px;padding:8px;width:320px}#out{margin-top:16px;font:16px monospace}</style></head>
+<body><h1>Slugify</h1><input id="in" value="  Hello,  World! "><div id="out"></div>
+<script src="slugify.browser.js"></script>
+<script>const i=document.getElementById('in'),o=document.getElementById('out');const r=()=>o.textContent=slugify(i.value);i.oninput=r;r();</script></body></html>
